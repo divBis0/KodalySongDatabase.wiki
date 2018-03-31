@@ -1,6 +1,6 @@
 To enter notation, select the "Upload New Image" button and then choose the image file you wish to insert.  
 
-     Note:  Image files must be in .png, .gif, .jpg, or .webp format for upload.
+_Note:  Image files must be in .png, .gif, .jpg, or .webp format for upload._
 
 When notating your song, please make sure to remember the following **AKI guidelines**:
 * The final note of the song should be G
