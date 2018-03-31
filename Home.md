@@ -2,7 +2,7 @@ Welcome to the KodalySongDatabase wiki!
 
 Below you will find information to help you complete your analyses, as well as the opportunity to give feedback to help us improve this system.
 
-**Tutorial**
+**Analysis Tutorial**
 * New Entry
 * Notation
 * Source Info
@@ -14,6 +14,8 @@ Below you will find information to help you complete your analyses, as well as t
 * Expression & Style
 * Pedagogy
 * Related Activities
+
+**Searching and Indexing**
 
 **FAQ's**
 
