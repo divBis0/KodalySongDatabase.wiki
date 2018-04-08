@@ -10,7 +10,7 @@ Enter the country or region of origin in the **Ethnic/Geographic Origin**.
 
 Enter the **Style/Type** of song.  Examples include (but are not limited to) folk song, ballad, singing game, play party, etc.
 
-If there are more verse than fit in the notation (generally more than 2), then put those words in the **Additional Lyrics** box. 
+If there are more verses than fit in the notation (generally more than 2), put those words in the **Additional Lyrics** box. 
 
-Add any **Historical Information** that is relevant to the song.  This can include origins of the song's performance, history of the time period the song was originally sung, etc.
+Add any available **Historical Information** that is relevant to the song.  This can include origins of the song's performance, history of the time period the song was originally sung, etc.
 
