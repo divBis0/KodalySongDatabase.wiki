@@ -2,7 +2,7 @@ For analysis purposes, all songs should have a G home tone, but that is not alwa
 
 Enter the **Level** for which you are analyzing the song.  This is how you will search for your 30 songs to submit for grading.
 
-Enter the **Grades Levels** with which you would use this song.  This can be just one grade level or a range, depending on the concepts addressed.
+Enter the **Grades Level(s)** with which you would use this song.  This can be just one grade level or a range, depending on the concepts addressed.
 
 Enter the **tempo** (BPM) at which you would sing the song.  
 
