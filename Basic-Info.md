@@ -4,4 +4,13 @@ Enter the **Level** for which you are analyzing the song.  This is how you will 
 
 Enter the **Grades Levels** with which you would use this song.  This can be just one grade level or a range, depending on the concepts addressed.
 
-Enter the **tempo** at which you would sing the song.  
+Enter the **tempo** (BPM) at which you would sing the song.  
+
+Enter the country or region of origin in the **Ethnic/Geographic Origin**. 
+
+Enter the **Style/Type** of song.  Examples include (but are not limited to) folk song, ballad, singing game, play party, etc.
+
+If there are more verse than fit in the notation (generally more than 2), then put those words in the **Additional Lyrics** box. 
+
+Add any **Historical Information** that is relevant to the song.  This can include origins of the song's performance, history of the time period the song was originally sung, etc.
+
