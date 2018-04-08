@@ -4,9 +4,9 @@ Below you will find information to help you complete your analyses, as well as t
 
 **Analysis Tutorial**
 * [New Entry](https://github.com/divBis0/KodalySongDatabase/wiki/Creating-a-New-Entry)
-* Notation
-* Source Info
-* Basic Info
+* [Notation](https://github.com/divBis0/KodalySongDatabase/wiki/Notation)
+* [Source Info](https://github.com/divBis0/KodalySongDatabase/wiki/Source-Info)
+* [Basic Info](https://github.com/divBis0/KodalySongDatabase/wiki/Basic-Info)
 * Melody
 * Rhythm
 * Form
