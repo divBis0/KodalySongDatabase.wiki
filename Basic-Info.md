@@ -4,7 +4,7 @@ Enter the **Level** for which you are analyzing the song.  This is how you will 
 
 Enter the **Grades Level(s)** with which you would use this song.  This can be just one grade level or a range, depending on the concepts addressed.
 
-Enter the **tempo** (BPM) at which you would sing the song.  
+Enter the **Tempo** (BPM) at which you would sing the song.  
 
 Enter the country or region of origin in the **Ethnic/Geographic Origin**. 
 
