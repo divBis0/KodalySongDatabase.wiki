@@ -12,5 +12,5 @@ Enter the **Style/Type** of song.  Examples include (but are not limited to) fol
 
 If there are more verses than fit in the notation (generally more than 2), put those words in the **Additional Lyrics** box. 
 
-Add any available **Historical Information** that is relevant to the song.  This can include origins of the song's performance, history of the time period the song was originally sung, etc.
+Add any available **Historical Information** that is relevant to the song.  This can include origins of the song's performance, history of the time period the song was originally sung, information about any famous people or places in the song, etc.
 
