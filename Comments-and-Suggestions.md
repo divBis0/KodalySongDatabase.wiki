@@ -1,0 +1,3 @@
+The Kodaly Song Database is a work in progress and is built to evolve as the needs of the AKI program and it's students change. With that in mind, we are using this page to compile a list of suggestions or improvements, and we will try to make sure they are included.
+
+* Edit the notation image so that it stays on the screen and you are not always required to scroll up and down to complete the analysis.
