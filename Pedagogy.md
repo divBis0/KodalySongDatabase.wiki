@@ -1,0 +1,1 @@
+As you analyze your song, determine which concepts you would teach using the song. These will be entered into the Pedagogy table.
