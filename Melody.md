@@ -18,7 +18,13 @@ A song with a _so_ home tone and s, d r m in the tone set would be so tetratonic
 A song with a _do_ home tone and d r m f s in the tone set would be do pentachord.
 Songs with the full scale should be listed in their mode (Mixolydian, Dorian, etc.)
 
-_One final note: no song should be listed with a hexatonic scale, since the notes could be rearranged to contain only steps._  
+_One final note: no song should be listed with a hexatonic scale, since the notes can be rearranged to contain only steps._  
 
-List the range for the song using numbers.  The home tone is 1, and anything below the home tone should be written in uppercase Roman Numerals.  
+List the **Range** for the song using numbers.  The home tone is 1, and anything below the home tone should be written in uppercase Roman Numerals.  
 Example:  A tone set with s, l, d r m with a _do_ home tone would be V-3.  That same tone set with a _la_ home tone would be VII-5.
+
+Enter any **Intervals** larger than a major 2nd using solfa initials (for example s,-d or r-t,).  For searching purposes, each interval should be entered into its own box.  You can add as many boxes as needed using the plus sign to the right of the box(es).
+
+List the **Melodic Patterns** in the song in the order in which they appear.  As with Intervals, each pattern should have its own box.  
+
+_Note:  Melodic patterns should have no side-by-side repeated notes, so in the song "Doggie, Doggie," for example, the first melodic pattern would just be s m s m.  _
