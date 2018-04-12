@@ -27,4 +27,4 @@ Enter any **Intervals** larger than a major 2nd using solfa initials (for exampl
 
 List the **Melodic Patterns** in the song in the order in which they appear.  As with Intervals, each pattern should have its own box.  
 
-_Note:  Melodic patterns should have no side-by-side repeated notes, so in the song "Doggie, Doggie," for example, the first melodic pattern would just be s m s m.  _
+_Note:  Melodic patterns should have no side-by-side repeated notes, so in the song "Doggie, Doggie," for example, the first melodic pattern would just be s m s m._
