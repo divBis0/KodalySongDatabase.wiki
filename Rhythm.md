@@ -1,16 +1,8 @@
 Important notes about this section:  
 * For any boxes that come up with a rhythm keypad, you can also use the numbers on your keyboard to input the rhythms.  
 
-1 = whole note
-2 = half note
-3 = quarter note
-4 = single eighth note
-5 = single sixteenth note
-6 = single beam
-7 = double beam
-8 = beamed eighth note
-9 = beamed sixteenth note
-0 = dot
+1 = whole note, 2 = half note, 3 = quarter note, 4 = single eighth note, 5 = single sixteenth note
+6 = single beam, 7 = double beam, 8 = beamed eighth note, 9 = beamed sixteenth note, 0 = dot
 
 * When entering rhythms, **be sure to enter them the same way each time** so that you are able to find each song containing the rhythm when you create your index pages.
 
