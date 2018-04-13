@@ -10,15 +10,15 @@ Below you will find information to help you complete your analyses, as well as t
 * [Melody](https://github.com/divBis0/KodalySongDatabase/wiki/Melody)
 * [Rhythm](https://github.com/divBis0/KodalySongDatabase/wiki/Rhythm)
 * [Form](https://github.com/divBis0/KodalySongDatabase/wiki/Form)
-* Harmony/Part Work
-* Expression & Style
-* Pedagogy
-* Related Activities
+* [Harmony/Part Work](https://github.com/divBis0/KodalySongDatabase/wiki/Harmony-Part-Work)
+* [Expression & Style](https://github.com/divBis0/KodalySongDatabase/wiki/Expression-&-Style)
+* [Pedagogy](https://github.com/divBis0/KodalySongDatabase/wiki/Pedagogy)
+* [Related Activities](https://github.com/divBis0/KodalySongDatabase/wiki/Related-Activities)
 
-**Searching and Indexing**
+**[Searching and Indexing](https://github.com/divBis0/KodalySongDatabase/wiki/Searching-and-Indexing)**
 
 **FAQ's**
 
-**Comments and Suggestions**
+**[Comments and Suggestions](https://github.com/divBis0/KodalySongDatabase/wiki/Comments-and-Suggestions)**
 
 **Recent Updates**
