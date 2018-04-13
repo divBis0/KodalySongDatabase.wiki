@@ -7,9 +7,9 @@ Below you will find information to help you complete your analyses, as well as t
 * [Notation](https://github.com/divBis0/KodalySongDatabase/wiki/Notation)
 * [Source Info](https://github.com/divBis0/KodalySongDatabase/wiki/Source-Info)
 * [Basic Info](https://github.com/divBis0/KodalySongDatabase/wiki/Basic-Info)
-* Melody
-* Rhythm
-* Form
+* [Melody](https://github.com/divBis0/KodalySongDatabase/wiki/Melody)
+* [Rhythm](https://github.com/divBis0/KodalySongDatabase/wiki/Rhythm)
+* [Form](https://github.com/divBis0/KodalySongDatabase/wiki/Form)
 * Harmony/Part Work
 * Expression & Style
 * Pedagogy
