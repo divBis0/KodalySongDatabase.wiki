@@ -16,3 +16,9 @@ Alternatively, you could also just renotate the song in its diminished form.
 
 **So I can renotate the rhythm of songs?**
 * Yes, if it reflects how the song is felt.  This is especially true of many songs written in 3/4 instead of 6/8, but is also the case for many songs in 4/4 using simple rhythms.  To determine the actual rhythm, look at the tempo and sing through the song.  Where do you feel the beat?  That should be how you decide on your rhythmic notation.  
+
+**What's the difference between _do_ pentatonic and extended _do_ pentatonic?**  
+* _do_ pentatonic is anything with a (d)rm sl tone set.  Extended _do_ pentatonic uses all 5 pitches, but outside of that limited range, so anything containing a high _do_ or low _so_, for example, would be considered extended _do_ pentatonic.
+
+**But what about a s,l, (d)rm tone set?**
+* Still extended do pentatonic
