@@ -14,5 +14,5 @@
 * In its diminished form, so quarter notes would be listed in the rhythm set and patterns as eighth notes, the half notes and quarter notes, etc.
 Alternatively, you could also just renotate the song in its diminished form.
 
-****So I can renotate the rhythm  for songs? ** **
+**So I can renotate the rhythm of songs?**
 * Yes, if it reflects how the song is felt.  This is especially true of many songs written in 3/4 instead of 6/8, but is also the case for many songs in 4/4 using simple rhythms.  To determine the actual rhythm, look at the tempo and sing through the song.  Where do you feel the beat?  That should be how you decide on your rhythmic notation.  
