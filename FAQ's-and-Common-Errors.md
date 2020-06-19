@@ -22,3 +22,6 @@ Alternatively, you could also just renotate the song in its diminished form.
 
 **But what about a s,l, (d)rm tone set?**
 * Still extended do pentatonic
+
+**Do I include groups of notes/rhythms in pedagogical concepts?**
+The only times you should be including groups of notes or rhythms would be when the concepts are taught together.  The most common examples are ta and ta-ti, ta and ta-tu-te, and _so_ and _mi_.  In almost every other case, you should be saving the groups of notes for the rhythmic and melodic pattern boxes.  
