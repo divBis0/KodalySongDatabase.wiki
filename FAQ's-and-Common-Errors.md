@@ -10,6 +10,9 @@
 **How do I determine the CSP?**
 * Think about best practices for children's voices.  You want to get them in their head voices, where they can match pitch more easily.  Research shows that the best keys for young voices are F and G, so that should be your default, especially for songs with a limited tone set (5 or 6 notes).  For songs that go up to a high _do_(or other hometone), you will want to choose a slightly lower key, something like D or E, but make sure you don't go too low, especially if the song also contains pitches below the hometone.  
 
+**Do I have to put something for Vocal Development?**
+* Definitely not.  The vocal development section is primarily for warm-ups, so only list something under vocal development in your analysis if you would actually REALLY use it to work on that concept.  Otherwise you're going to clutter up your vocal development lists and make it a less practical resource.  
+
 **How do I analyze the rhythm for cut time songs?**  
 * In its diminished form, so quarter notes would be listed in the rhythm set and patterns as eighth notes, the half notes and quarter notes, etc.
 Alternatively, you could also just renotate the song in its diminished form.
@@ -23,5 +26,8 @@ Alternatively, you could also just renotate the song in its diminished form.
 **But what about a s,l, (d)rm tone set?**
 * Still extended do pentatonic
 
+**Do I need to list other modes as extended pentatonic?**
+* No, _do_ is the only one we worry about listing separately.
+
 **Do I include groups of notes/rhythms in pedagogical concepts?**
-The only times you should be including groups of notes or rhythms would be when the concepts are taught together.  The most common examples are ta and ta-ti, ta and ta-tu-te, and _so_ and _mi_.  In almost every other case, you should be saving the groups of notes for the rhythmic and melodic pattern boxes.  
+* The only times you should be including groups of notes or rhythms would be when the concepts are taught together.  The most common examples are ta and ta-ti, ta and ta-tu-te, and _so_ and _mi_.  In almost every other case, you should be saving the groups of notes for the rhythmic and melodic pattern boxes.  
