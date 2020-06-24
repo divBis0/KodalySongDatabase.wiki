@@ -28,3 +28,10 @@ Enter any **Intervals** larger than a major 2nd using solfa initials (for exampl
 List the **Melodic Patterns** in the song in the order in which they appear.  As with Intervals, each pattern should have its own box.  
 
 _Note:  Melodic patterns should have no side-by-side repeated notes, so in the song "Doggie, Doggie," for example, the first melodic pattern would just be s m s m._
+
+Analyzing **home tones other than _do_**:
+Normally when listing tone sets, intervals, and melodic patterns, anything below the home tone should have a **subscript** (comma), and anything with the higher home tone and above should have a **superscript** (apostrophe).  For searching purposes, however, when doing your analyses, anything below _do_ should have a subscript, while high _do_ and above should get a superscript.  
+
+For example...
+* Ghost of Tom (or John) would have a tone set listed as m, f, s, (l,) t, d r m  s l
+* Shady Grove's tone set would be d (r) m  s l  d'  
