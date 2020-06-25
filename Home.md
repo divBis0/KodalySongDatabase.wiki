@@ -15,7 +15,7 @@ Below you will find information to help you complete your analyses, as well as t
 * [Pedagogy](https://github.com/divBis0/KodalySongDatabase/wiki/Pedagogy)
 * [Related Activities](https://github.com/divBis0/KodalySongDatabase/wiki/Related-Activities)
 
-
+**[Required Fields](https://github.com/divBis0/KodalySongDatabase/wiki/Required-Fields)**
 
 **[Searching and Indexing](https://github.com/divBis0/KodalySongDatabase/wiki/Searching-and-Indexing)**
 
