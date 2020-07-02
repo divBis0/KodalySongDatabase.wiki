@@ -12,15 +12,22 @@ Indicate the grade level at which students can read the **Rhythm**.
 
 _What makes a good present song?_
 
-Things to keep in mind when choosing a good **melodic** present song:
-* The song should contain only known rhythms so that the main focus can be on the melody.
-* The new pitch should be in a clear spot, preferably just once and preferably toward the end of the song (although the last two points have a little more give).
-* The pitch should be preceded by the closest known pitch, preferably in a downward motion.  Obviously this isn't always possible, like when the new pitch is higher than any other pitch the students are learning.
+In general, first and foremost look for a song that the students love to sing! Ideally, there will be a singing game that goes along with it so that kids don't mind singing it over and over again and are therefore VERY familiar with it before getting to the present.
 
-Things to keep in mind when choosing a **rhythmic** present song:
+An ideal **melodic** present song is one in which...
+* The new pitch appears in a clear spot 
+* The new pitch appears only once 
+* The new pitch appears close to the end
+* All other melodic pitches are known
+* Ideally all rhythmic elements are known and simple
+* The new element is approached and left from the closest known pitch (preferably by step and preferably from above)
+* The new pitch is in a location that makes it easily extractable
 
-* All other rhythmic elements in the song should be familiar ones, and preferably on the simpler side.
-* The rhythm should occur only once in the song, in a very clear spot, and preferably toward the end (for example, "Love Somebody" or "Tideo" for ta-ka-ti-ki), or several times in the same context each time (for example, "Fed My Horse" for ta-tiki).
+An ideal **rhythmic** present song is one in which...
+* The new rhythm appears in a clear spot
+* The new rhythm appears only once
+* The new rhythms occurs close to the end
+* All other rhythmic elements are previously known and are as simple as possible
+* The new rhythm is in a location that is clearly extractable
 
-One final note:  For both rhythmic and melodic presents, I also like to try to choose songs with games or activities that the kids really enjoy so that they don't mind singing the song over and over again and are therefore VERY familiar with it before we get to the present, but that's just my personal preference, not a requirement.
-
+_Note:_  If you can't find a whole song that fits that criteria, you could also consider using a segment from a song as long as that segment still meets the other criteria.  In that case, please note which phrase you would be using under Comments.
